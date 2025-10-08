@@ -12,7 +12,7 @@ lang: "en"
 Welcome to **Blue Magic Hash EU**, your trusted European source for premium hashish.  
 We specialize in **Blue Magic Hash**, **Authentic Magic Hash**, and our **signature Blue Magic Patron** line — crafted for purity, potency, and consistency.
 
-[![Blue Magic Hash Banner](/assets/images/blue-magic-hash-banner.jpg)](/shop)
+[![Blue Magic Hash Banner](https://i0.wp.com/bluemagichash.eu/wp-content/uploads/2025/05/cm7sf3q6e000003l06etv7sa2-662x800-1.jpg)](/shop)
 
 ---
 
